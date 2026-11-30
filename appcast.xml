@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Teavy Connect</title>
         <item>
+            <title>0.1.7</title>
+            <pubDate>Mon, 30 Nov 2026 21:22:55 +0800</pubDate>
+            <link>https://github.com/xshowee/teavy-connect-releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/xshowee/teavy-connect-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- 新增远程麦克风：在设置里打开后，iPhone、iPad 上说的话会作为 Mac 的麦克风输入，可用于听写和语音输入。
+- 打开过远程麦克风的话，卸载 Teavy Connect 前先在设置里关掉它。
+]]></description>
+            <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.7/Teavy-Connect-0.1.7.dmg" length="5754771" type="application/octet-stream" sparkle:edSignature="UttoJj8B/PycJXj/EQwaFSbzVnz5GYVkzjyn6ze0ZHSw0p3CmCpDA/RYKvXc9TkxCCvuiDmT/XghY/ruJIgBCg=="/>
+        </item>
+        <item>
             <title>0.1.6</title>
             <pubDate>Sun, 29 Nov 2026 12:01:50 +0800</pubDate>
             <link>https://github.com/xshowee/teavy-connect-releases</link>
@@ -31,22 +44,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.5/Teavy-Connect-0.1.5.dmg" length="5112566" type="application/octet-stream" sparkle:edSignature="EmEynfhp+PNjY8b+vgKxBj6UVlLIHJEdB1fSwJ/lsEcie3bJkgLcIgYZHoUbmXFn80DIMEwa/0ecPZ/WDhJiAg=="/>
         </item>
-        <item>
-            <title>0.1.4</title>
-            <pubDate>Sat, 28 Nov 2026 22:24:30 +0800</pubDate>
-            <link>https://github.com/xshowee/teavy-connect-releases</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/xshowee/teavy-connect-releases/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- 新图标：App 图标和菜单栏图标换成冒着热气的茶杯，菜单栏里有问题时热气换成感叹号，连不上后台代理时加一道斜线。
-- 去掉“高级 › UDP 中转”。旧版里配过的中转规则不再生效，可以删掉对应的端口转发。
-]]></description>
-            <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.4/Teavy-Connect-0.1.4.dmg" length="5103574" type="application/octet-stream" sparkle:edSignature="e9N1F4WPp9BJtHC+DdB2xzSUwwr89o/F8FeR5zOjVDsQ6n8HaMkkUcwroAfjRvGgzQDQm50pw4ZOl7P5h+iIAA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: DAmeT/bTRZlWQz21E1Jh0G9DV0TaOADJIBNJgK69eD5E9b+0luhQQV1Os1sIPYOrJ8LVA1L/4KwUOwA/sFw6BA==
-length: 3782
+edSignature: Tp//KDuZfAQR/akFUTNjFZwKapbZ6Bq+KB1dHzFEPH5VYIhHGyRNkResxNt1x5joUJu2UytDUWlsvz+yUr8fDA==
+length: 3732
 -->

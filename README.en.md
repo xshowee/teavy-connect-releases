@@ -35,4 +35,6 @@ Teavy Connect opens a single port, **5950 by default, the same number for UDP an
 
 ## Uninstall
 
+If you turned on Remote Microphone, turn it off in Settings and wait for the driver to be removed before uninstalling; otherwise a "Teavy Connect" input device stays behind.
+
 Choose "Uninstall Background Agent…" from the menu, then delete Teavy Connect from Applications. Pairings and the agent's identity stay in `/Library/Application Support/Teavy Connect` so a reinstall keeps working; delete that folder with administrator rights if you no longer need it. The hidden `_teavyconnect` user can't be removed (deleting user records requires Full Disk Access); it does no harm and is reused on reinstall.

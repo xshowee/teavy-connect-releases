@@ -56,4 +56,6 @@ Teavy Connect 只开放一个端口，默认 **5950，UDP 和 TCP 同号**（可
 
 ## 卸载
 
+打开过“远程麦克风”的话，先在设置里关掉它，等驱动卸载完再卸载 Teavy Connect，否则输入设备里会一直留着“Teavy Connect”。
+
 菜单里选“卸载后台代理…”，再把 Teavy Connect 从“应用程序”里删掉。配对和代理的身份留在 `/Library/Application Support/Teavy Connect`，重新安装后照常可用；不再需要的话用管理员权限删掉这个目录。系统里留下的隐藏用户 `_teavyconnect` 删不掉（删除用户记录需要“完全磁盘访问”），不影响使用，重装时沿用。

@@ -6,6 +6,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Teavy Connect</title>
         <item>
+            <title>0.1.10</title>
+            <pubDate>Sat, 05 Dec 2026 01:16:59 +0800</pubDate>
+            <link>https://github.com/xshowee/teavy-connect-releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/xshowee/teavy-connect-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- 重做“聚焦搜索回到屏幕中间”：上一版在高性能模式下不起作用，现在点一下，聚焦搜索和“应用程序”面板就会回到当前屏幕正中。
+]]></description>
+            <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.10/Teavy-Connect-0.1.10.dmg" length="5773806" type="application/octet-stream" sparkle:edSignature="JwTRdnZCFNi61W7hjeVuSSj80dlcqqdkA6oTYQSKGUGWff6cFSHKeATXfVxMb0+j/FI+V1gVyaT+95buWWeRBw=="/>
+        </item>
+        <item>
             <title>0.1.9</title>
             <pubDate>Fri, 04 Dec 2026 23:36:46 +0800</pubDate>
             <link>https://github.com/xshowee/teavy-connect-releases</link>
@@ -30,22 +42,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.8/Teavy-Connect-0.1.8.dmg" length="5755576" type="application/octet-stream" sparkle:edSignature="rFFK66ykbW2fWBozcquSuFJYHAqXxSZ5cZ6Wy7t3H1P6GNlk6CR+QJJsjTdyEu24qIb/vGv5RCGXwD+QOR6wDQ=="/>
         </item>
-        <item>
-            <title>0.1.7</title>
-            <pubDate>Mon, 30 Nov 2026 21:22:55 +0800</pubDate>
-            <link>https://github.com/xshowee/teavy-connect-releases</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/xshowee/teavy-connect-releases/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- 新增远程麦克风：在设置里打开后，iPhone、iPad 上说的话会作为 Mac 的麦克风输入，可用于听写和语音输入。
-- 打开过远程麦克风的话，卸载 Teavy Connect 前先在设置里关掉它。
-]]></description>
-            <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.7/Teavy-Connect-0.1.7.dmg" length="5754771" type="application/octet-stream" sparkle:edSignature="UttoJj8B/PycJXj/EQwaFSbzVnz5GYVkzjyn6ze0ZHSw0p3CmCpDA/RYKvXc9TkxCCvuiDmT/XghY/ruJIgBCg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 1ZQEQK/y7p4shZ2mfBBykOzH16m+ni6P0ijQmyJ4SrsxU9QO0N+BxXvYg8Asja7plbG2q0cMkYQW7orxJVnqDQ==
-length: 3739
+edSignature: juY98bG4f6JfkR40LaLj1tpj5OkXX+WSGFP7jZwCxY+w8ylS3UAI1poib/KRp5Q467Jd/b60G6Td5MtpriPDCQ==
+length: 3694
 -->

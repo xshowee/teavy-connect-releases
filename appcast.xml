@@ -6,6 +6,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Teavy Connect</title>
         <item>
+            <title>0.1.8</title>
+            <pubDate>Fri, 04 Dec 2026 23:04:58 +0800</pubDate>
+            <link>https://github.com/xshowee/teavy-connect-releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/xshowee/teavy-connect-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- 菜单新增“聚焦搜索回到屏幕中间”：聚焦搜索或“应用程序”面板跑到屏幕外时，点一下就回到正中。
+]]></description>
+            <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.8/Teavy-Connect-0.1.8.dmg" length="5755576" type="application/octet-stream" sparkle:edSignature="rFFK66ykbW2fWBozcquSuFJYHAqXxSZ5cZ6Wy7t3H1P6GNlk6CR+QJJsjTdyEu24qIb/vGv5RCGXwD+QOR6wDQ=="/>
+        </item>
+        <item>
             <title>0.1.7</title>
             <pubDate>Mon, 30 Nov 2026 21:22:55 +0800</pubDate>
             <link>https://github.com/xshowee/teavy-connect-releases</link>
@@ -31,22 +43,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.6/Teavy-Connect-0.1.6.dmg" length="5114099" type="application/octet-stream" sparkle:edSignature="tFQCHUzDDHTdDCSYW6vFCdaDLPpM4s+D9iUW6k5TrUgu0U54YB7arlPysyIZnW9F1n/Kz9LnJB4ZKH6HAmWZDg=="/>
         </item>
-        <item>
-            <title>0.1.5</title>
-            <pubDate>Sat, 28 Nov 2026 23:04:27 +0800</pubDate>
-            <link>https://github.com/xshowee/teavy-connect-releases</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/xshowee/teavy-connect-releases/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- 菜单、配对窗口和设置里的说明改得更简洁，配对窗口的提示更醒目。
-- 手动检查更新时，已是最新版本会用中文提示。
-]]></description>
-            <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.5/Teavy-Connect-0.1.5.dmg" length="5112566" type="application/octet-stream" sparkle:edSignature="EmEynfhp+PNjY8b+vgKxBj6UVlLIHJEdB1fSwJ/lsEcie3bJkgLcIgYZHoUbmXFn80DIMEwa/0ecPZ/WDhJiAg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Tp//KDuZfAQR/akFUTNjFZwKapbZ6Bq+KB1dHzFEPH5VYIhHGyRNkResxNt1x5joUJu2UytDUWlsvz+yUr8fDA==
-length: 3732
+edSignature: dU5LNMc3K9KL6BQhDDY1KToOPngHZfzT64fvEWI2hZ6bftPju5U0SP7chSrRd4qYiITGtwuODILjFi3sBNc8BQ==
+length: 3711
 -->

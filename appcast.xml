@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Teavy Connect</title>
         <item>
+            <title>0.2.0</title>
+            <pubDate>Thu, 24 Dec 2026 21:35:59 +0800</pubDate>
+            <link>https://github.com/xshowee/teavy-connect-releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/xshowee/teavy-connect-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- 新增双向剪贴板文件传输：在 Mac 上复制的文件可经 Teavy Connect 发送到 iPhone / iPad，在 iPhone / iPad 上复制的文件也能放到 Mac 剪贴板（需保持菜单栏应用运行）。
+- 菜单栏应用首次打开时自动注册为登录项，方便随时使用剪贴板文件传输。
+- 修复卸载后台代理后仍会自动重新注册守护进程的问题。
+- 点击“聚焦搜索回到屏幕中间”后自动收起菜单栏面板。
+]]></description>
+            <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.2.0/Teavy-Connect-0.2.0.dmg" length="6151573" type="application/octet-stream" sparkle:edSignature="ZBd4xnnZpmsfQgiotuo1EcCulejHOYTxvmqzwHd7AVEJiBS7hlsr/X4OQCwKrRPen7O3xUX6khz1VlkN5LIgCA=="/>
+        </item>
+        <item>
             <title>0.1.10</title>
             <pubDate>Sat, 05 Dec 2026 01:16:59 +0800</pubDate>
             <link>https://github.com/xshowee/teavy-connect-releases</link>
@@ -30,21 +45,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.9/Teavy-Connect-0.1.9.dmg" length="5759181" type="application/octet-stream" sparkle:edSignature="LYoH+caLxb1J8//8JVMKa901hKGfTjCLVmuOtOvzdhJkrNumy/+nNGXbedAYfd7nQcsxmA3uxoe3c7CbAXbtCg=="/>
         </item>
-        <item>
-            <title>0.1.8</title>
-            <pubDate>Fri, 04 Dec 2026 23:04:58 +0800</pubDate>
-            <link>https://github.com/xshowee/teavy-connect-releases</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/xshowee/teavy-connect-releases/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- 菜单新增“聚焦搜索回到屏幕中间”：聚焦搜索或“应用程序”面板跑到屏幕外时，点一下就回到正中。
-]]></description>
-            <enclosure url="https://github.com/xshowee/teavy-connect-releases/releases/download/v0.1.8/Teavy-Connect-0.1.8.dmg" length="5755576" type="application/octet-stream" sparkle:edSignature="rFFK66ykbW2fWBozcquSuFJYHAqXxSZ5cZ6Wy7t3H1P6GNlk6CR+QJJsjTdyEu24qIb/vGv5RCGXwD+QOR6wDQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: juY98bG4f6JfkR40LaLj1tpj5OkXX+WSGFP7jZwCxY+w8ylS3UAI1poib/KRp5Q467Jd/b60G6Td5MtpriPDCQ==
-length: 3694
+edSignature: EjNZ1E5PCME3Y2wQj+9CHfNQ5YeMBLRdkv6vqtEOd3wk6bmHVM5XYkk+jb+yFZsFvs+qm9b++NyP0TLhM9xvBg==
+length: 4024
 -->
